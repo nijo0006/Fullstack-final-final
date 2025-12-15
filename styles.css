@@ -1,0 +1,1280 @@
+* {
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+
+    line-height: 2; /* 2 gange font-størrelsen */
+}
+
+body {
+    background-color: white;
+}
+
+/*-----------------------------------
+h1 female perspective + logo
+-----------------------------------*/
+
+/* FEMALE PERSPECTIVE LOGO + TEKST */
+h1.logo {
+    margin: 0;
+}
+
+/*  FEMALE PERSPECTIVE LOGO + TEKST  LINKS*/
+h1.logo a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: rgb(0, 56, 168);
+    font-size: 30px;
+    line-height: 1.1;
+}
+
+
+/* logo-billedet */
+.logo-img {
+    width: 60px;
+    height: auto;
+}
+
+/*  */
+.logo-text {
+    font-size: 20px;
+    line-height: 1.1;
+    font-family: Arial;
+}
+
+/*-----------------------------------
+header punkter
+ -----------------------------------*/
+header {
+
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    position: sticky;
+    top: 0;
+    background-color: #fcebf9;
+    padding: 15px 40px;
+    z-index: 9999; /* gør bla at timeline går under headeren og ikke køre ovenpå*/
+    justify-content: space-between;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px; /* afstand mellem links */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: rgb(0, 56, 168);
+    font-family: Arial;
+    font-size: 15px;
+    padding: 4px 10px;
+    border-radius: 60px;
+}
+
+nav ul li a:hover {
+    font-weight: bold;
+    transform: scale(1.05);
+}
+
+/*to make the "active" tag bold when on that specific page*/
+
+nav ul li a.active {
+    font-weight: bold;
+}
+
+/*-----------------------------------
+header punkter
+ -----------------------------------*/
+
+.timeline-header {
+    text-align: center;
+    padding: 1.4rem 0;
+    background-color: whitesmoke;
+    font-weight: 600;
+}
+
+/* ------------------------------
+   FORSIDE
+   ------------------------------ */
+
+.frontpage1st-section {
+    background-color: white;
+}
+
+.frontpage-quotebold {
+    display: flex;
+    justify-content: flex-start;
+    padding-top: 100px;
+    padding-left: 80px;
+    color: rgb(0, 56, 168);
+    font-size: 50px;
+    line-height: 1;
+}
+
+.frontpage-quoteitalic {
+    display: flex;
+    justify-content: flex-start;
+    padding-left: 80px;
+    margin-bottom: 40px;
+    color: rgb(0, 56, 168);
+    font-size: 45px;
+    font-style: italic;
+    font-weight: lighter;
+    line-height: 1;
+}
+
+.circle-containers-frontpage {
+    display: flex;
+    justify-content: space-evenly;
+    padding-bottom: 50px;
+    padding-top: 10px;
+}
+
+.circle-container-frontpage1 {
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    height: 120px;
+    width: 120px;
+    padding: 150px;
+    background-color: #fcebf9;;
+    color: rgb(239, 112, 166);
+    white-space: nowrap;
+    animation-duration: 6s;
+
+}
+
+.circle-container-frontpage1 h4, .circle-container-frontpage2 h4 {
+    font-weight: bold;
+    font-size: 80px;
+    line-height: 1.5;
+}
+
+.circle-container-frontpage1 h5, .circle-container-frontpage2 h5 {
+    font-style: italic;
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.circle-container-frontpage2 {
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    height: 120px;
+    width: 120px;
+    padding: 150px;
+    border-radius: 50%;
+    background-color: #fcebf9;;
+    color: rgb(239, 112, 166);
+    white-space: nowrap;
+}
+
+/* boble-1 */
+.circle-container-frontpage1 {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #fcebf9, rgb(248, 230, 237));
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* boble-2 */
+.circle-container-frontpage2 {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #fcebf9, rgb(248, 230, 237));
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.tagline {
+    padding-bottom: 5px;
+}
+
+.tagline-quote {
+    display: flex;
+    justify-content: flex-start;
+    padding-top: 20px;
+    padding-left: 80px;
+    padding-bottom: 50px;
+    color: rgba(129, 177, 234, 0.76);
+    font-size: 30px;
+    font-style: italic;
+    font-weight: lighter;
+}
+
+.index-title {
+    display: flex;
+    justify-content: center;
+    padding-top: 25px;
+    padding-bottom: 100px;
+    color: rgb(0, 56, 168);
+}
+
+.text-box1, .text-box2, .text-box3 {
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    height: 300px;
+    width: 300px;
+    background-color: #fcebf9;
+    color: rgb(0, 56, 168);
+    white-space: normal;
+    font-size: 20px;
+}
+
+.text-box1 p:hover,
+.text-box2 p:hover,
+.text-box3 p:hover {
+    transform: scale(1.05);
+    transition: 0.2s ease;
+}
+
+.info {
+    padding-top: 20px;
+    font-size: 12px;
+}
+
+.quote-link {
+    text-decoration: none; /* ingen blå understregning */
+}
+
+.quote-link:hover .text-box1 {
+    cursor: pointer;
+}
+
+.image_index img {
+    width: 100%;
+    height: auto;
+}
+
+.frontpage {
+    position: relative;
+    margin-bottom: 80px;
+}
+
+.small-text-boxes {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    gap: 50px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* sætter det hele i midten */
+}
+
+.frontpage-whitespace {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 40px 100px;
+    background: linear-gradient(to bottom right, #fdeaff 0%, #ffffff 70%);
+    border-radius: 20px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
+    color: rgb(0, 56, 168);
+    text-align: center;
+}
+
+.frontpage-whitespace h3 {
+    font-size: 30px;
+    font-weight: 600;
+    color: rgb(0, 56, 168);
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.frontpage-whitespace p {
+    font-size: 17px;
+    color: rgb(0, 56, 168);
+    margin-top: 20px;
+}
+
+/*-------------------------------------
+INFO
+ -------------------------------------*/
+#info-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 25px;
+    color: rgb(0, 56, 168);
+    padding-bottom: 30px;
+}
+
+#info-text {
+    display: flex;
+    justify-content: center;
+    padding: 20px 50px 30px 50px;
+    font-style: italic;
+    font-weight: lighter;
+    font-size: 15px;
+}
+
+.circle-container {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    margin: 40px 0;
+}
+
+.circle-container1, .circle-container2, .circle-container3, .circle-container4, .circle-container5 {
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    height: 80px;
+    width: 80px;
+    padding: 120px;
+    border-radius: 50%;
+    background-color: rgba(217, 221, 255);
+    color: rgb(0, 56, 168);
+    white-space: nowrap;
+
+
+}
+
+.circle-container h5 {
+    font-style: italic;
+    flex-direction: column;
+    margin-top: 10px;
+    color: rgba(0, 56, 168, 0.56);
+}
+
+.circle-container5 h4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle-container {
+    padding-bottom: 50px;
+}
+
+.circle-container div:hover {
+    transform: scale(1.10);
+    background-color: rgba(217, 221, 255, 0.5);
+}
+
+
+/*------INFO CHARTS STYLING----------*/
+#chart-title {
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+#charts {
+    margin-top: 50px;
+    margin-left: 300px;
+    margin-right: 300px;
+    margin-bottom: 100px;
+}
+
+.chart-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px 100px 100px 100px;
+    align-items: flex-start;
+    border-radius: 12px;
+    flex-wrap: nowrap; /* holder dem på én linje */
+    overflow-x: auto;
+}
+
+.charts-box {
+    background-color: #fcebf9;
+    flex-wrap: nowrap;
+    overflow-x: auto; /* scroll hvis for smal skærm */
+}
+
+.chart-wrapper {
+    flex: 500px; /* fast bredde pr. chart */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 250px;
+    min-width: 250px;
+}
+
+.chart-wrapper canvas {
+    width: 100% !important;
+    height: 100% !important; /* fylder hele wrapperen */
+}
+
+#admissionValue { /*   adgangskvotient   */
+    font-size: 40px;
+    color: deeppink;
+    /*mangler en fed skrift og nok en font-weight der er høj også */
+    padding-top: 40px;
+
+}
+
+.gender-grid {
+    padding-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(5, 30px); /* faste kolonner */
+    gap: 5px;
+}
+
+.gender-icon {
+    width: 30px;
+    height: 30px;
+    background-size: contain; /* viser hele ikonet */
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.female-percentage {
+    margin-top: 15px;
+    font-size: 15px;
+    color: deeppink;
+    font-weight: bold;
+    text-align: center;
+    padding-top: 10px;
+}
+
+
+/* Farver */
+.gender-icon.female {
+    background-image: url('../photos/pink-icon.png');
+}
+
+.gender-icon.male {
+    background-image: url('../photos/grey-icon.png');
+}
+
+
+/* ------------------------------
+   BIAS CASES
+   ------------------------------ */
+
+.biascaseintro {
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    padding-top: 20px;
+    color: rgb(0, 56, 168);
+    font-size: 15px;
+}
+
+.biascaseintro h3 {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding-top: 25px;
+    color: rgb(0, 56, 168);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.why-are-women-necesary h3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+
+.why-are-women-necesary p {
+    font-style: italic;
+}
+
+.women-biascase {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+
+}
+
+.why-are-women-necesary {
+    background-color: white;
+    padding-left: 100px;
+
+
+}
+
+.when-women-are-needed, .when-women-participate {
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    margin-top: 50px;
+    margin-left: 100px;
+    margin-right: 100px;
+    height: 400px;
+    width: 400px;
+    color: rgb(0, 56, 168);
+    white-space: normal;
+    font-size: 20px;
+    font-weight: lighter;
+}
+
+.when-women-participate {
+    background-color: rgba(166, 241, 160, 0.45);
+}
+
+.when-women-are-needed {
+    background-color: rgba(246, 155, 155, 0.51);
+}
+
+
+.biascasesh2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 25px;
+    color: rgb(0, 56, 168);
+}
+
+/* Universal layout for all bias cases */
+.biascase-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    width: 100%;
+}
+
+/* Text column */
+.biascase-text {
+    flex: 1;
+}
+
+/* Heading above paragraph */
+.biascase-text h3 {
+    margin-bottom: 15px;
+}
+
+/* Image column */
+.biascase-photo img {
+    max-width: 500px;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.biascase1, .biascase2, .biascase3, .biascase4, .biascase5, .biascase6, .biascase7 {
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    padding: 50px;
+    color: rgb(0, 56, 168);
+    font-size: 15px;
+}
+
+/* Backgrounds — keep these as they are */
+.biascase1 {
+    background-color: #fcebf9;
+}
+
+.biascase2 {
+    background-color: white;
+}
+
+.biascase3 {
+    background-color: rgb(0, 56, 168);
+    color: white;
+}
+
+.biascase4 {
+    background-color: white;
+}
+
+.biascase5 {
+    background-color: #fcebf9;
+}
+
+.biascase6 {
+    background-color: rgb(0, 56, 168);
+    color: white;
+}
+
+.biascase7 {
+    background-color: white;
+}
+
+.biascase-sources {
+    font-style: italic;
+    font-size: 12px;
+}
+
+/* ------------------------------
+   TIMELINE
+   ------------------------------ */
+/** Container that wraps the entire timeline */
+.timeline-wrapper {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    position: relative; /** Allows pseudo-elements to be positioned inside */
+}
+
+/* --- TIMELINE LIST --- */
+/** The main timeline list */
+.timeline {
+    list-style: none; /** Removes default list bullets */
+    margin: 0;
+    padding: 0;
+    position: relative; /** Enables positioning of the vertical line */
+}
+
+/* --- VERTICAL TIMELINE LINE --- */
+/** Creates the central vertical line */
+.timeline::before {
+    content: ""; /** Required for pseudo-element */
+    position: absolute; /** Positions element relative */
+    top: 0;
+    bottom: 0; /** Stretch full height */
+    left: 50%; /** Center horizontally */
+    width: 5px; /** Line thickness */
+    background: rgba(217, 221, 255);
+    transform: translateX(-50%);
+}
+
+/* --- TIMELINE ITEMS --- */
+/** Individual timeline event item */
+.timeline li {
+    align-items: flex-start;
+    width: 50%;
+    padding: 25px 45px;
+    position: relative; /** Needed for positioning the circle */
+}
+
+/* Alternate layout: left + right side */
+.timeline li:nth-child(odd) {
+    left: 0;
+}
+
+/** Odd = left side */
+.timeline li:nth-child(even) {
+    left: 50%;
+}
+
+/** Even = right side */
+
+/* --- IMAGE IN TIMELINE --- */
+/** Image used inside a timeline entry */
+.timeline-img {
+    width: 140px;
+    border-radius: 10px;
+    flex-shrink: 0; /** Prevents distortion */
+    padding-bottom: 10px;
+}
+
+/* --- MARKER DOT --- */
+/** Circle indicator for each timeline item */
+.timeline li::before {
+    content: ""; /** Makes pseudo-element visible */
+    position: absolute; /** Absolute inside <li> */
+    top: 28px;
+    width: 22px;
+    height: 22px;
+    background: rgb(0, 56, 168);
+    border: 4px solid rgb(0, 56, 168); /** Blue outline */
+    border-radius: 50%;
+    z-index: 10; /** Above background */
+    left: calc(100% - 10px); /** Near center line */
+    transform: translateX(-50%); /** Center alignment */
+}
+
+/* Adjust marker for even items */
+.timeline li:nth-child(even)::before {
+    left: -10px; /** Moves dot to match right-side items */
+}
+
+/* --- CONTENT BLOCK STYLING --- */
+/** Styles headings and paragraphs */
+.timeline li p {
+    background: rgba(217, 221, 255);
+    padding: 18px 22px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    color: #4B2E2A;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.small-title-timeline {
+    background: rgba(217, 221, 255);
+    padding: 18px 22px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    color: #4B2E2A;
+    font-style: italic;
+    font-weight: bold;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+/** Styles <small> text similarly */
+.timeline li small {
+    display: inline-block; /** Inline-block for padding */
+    background: rgba(217, 221, 255);
+    padding: 18px 22px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    color: #4B2E2A;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* --- TITLE LABEL --- */
+/** Section titles for each timeline item */
+.timeline li .title {
+    display: inline-block; /** Fit-to-content box */
+    background: rgb(0, 56, 168);
+    color: rgba(217, 221, 255);
+    padding: 20px 18px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 20px;
+    letter-spacing: 0.5px;
+}
+
+/* --- IMAGE + TITLE LAYOUT ---- */
+/** Container for aligning image + title horizontally */
+.title-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/** Smaller version of timeline image (inside title row) */
+.title-row .timeline-img {
+    width: 110px;
+    height: auto;
+    border-radius: 10px;
+    flex-shrink: 0; /** Prevents deformation */
+}
+
+
+/*-----------------------
+ Rollemodeller + videoer
+ ------------------------*/
+
+/*------Rollemodeller + videoer-------*/
+.women-in-IT {
+    padding: 60px;
+    background: #e8e8ff;
+}
+
+.video-students-container,
+.video-workers-container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 60px;
+}
+
+/* TITLER */
+.women-in-IT h2 {
+    text-align: center;
+    font-size: 28px;
+    color: rgb(0, 56, 168);
+    font-style: italic;
+    font-weight: 500;
+}
+
+.women-in-IT h3 {
+    font-size: 20px;
+    font-weight: 500;
+    color: rgb(0, 56, 168);
+    border-bottom: solid;
+    margin-bottom: 25px;
+}
+
+.women-in-IT p {
+    color: rgb(0, 56, 168);
+    border-bottom: solid;
+    margin-bottom: 25px;
+}
+
+/* VIDEOER – DEN ENKLE LØSNING */
+.video-container {
+    position: relative;
+    width: 260px; /* Ens bredde */
+    height: 450px; /* Ens højde */
+    overflow: hidden; /* Beskær videoen */
+}
+
+.video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Gør alle videoer samme størrelse */
+    cursor: pointer;
+}
+
+/* PLAY-KNAPPEN */
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255, 255, 255, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.play-button::before {
+    content: "";
+    border-style: solid;
+    border-width: 10px 0 10px 18px;
+    border-color: transparent transparent transparent #555;
+}
+
+/* ------------------------------
+   UDDANNELSER
+   ------------------------------ */
+/* map */
+
+#info-map {
+    display: flex;
+    justify-content: center;
+    padding-top: 45px;
+    color: rgb(0, 56, 168);
+}
+
+.map-wrapper {
+    display: flex;
+    justify-content: center;
+    padding-top: 75px;
+}
+
+#map {
+    height: 500px;
+    width: 60%; /* ← ændret fra 80% til 60% */
+    max-width: 900px; /* ← optional: så det ikke bliver gigantisk på store skærme */
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* titel */
+#info-title {
+    display: flex;
+    justify-content: center;
+    padding-top: 25px;
+    color: rgb(0, 56, 168);
+}
+
+/* overskrift */
+.educationlocation {
+    margin: 0 auto;
+    padding: 25px 30px;
+    max-width: 1500px;
+    color: rgb(0, 56, 168);
+}
+
+.education-container {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 0 50px;
+    box-sizing: border-box;
+}
+
+/* Fælles styling for ALLE square-sektioner */
+.square-cph1,
+.square-cph2,
+.square-jutland1,
+.square-jutland2,
+.square-jutland3,
+.square-bornholm1,
+.square-fyn1 {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr)); /* 4 lige kolonner */
+    margin: 20px 0;
+    max-width: 1500px;
+    gap: 15px
+}
+
+
+.square-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10%;
+    height: 450px;
+    max-width: 350px;
+    background-color: rgba(217, 221, 255);
+    color: rgb(0, 56, 168);
+    white-space: normal;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.education-logo img {
+    display: flex;
+    align-items: center;
+    max-width: 300px;
+    max-height: 80px;
+    margin: 40px 20px;
+}
+
+.uddannelser-liste {
+    position: absolute;
+    top: 135px;
+    left: 30px;
+    right: 30px;
+    font-size: 14px;
+    color: black;
+    margin: 0;
+    padding-left: 16px;
+}
+
+.uddannelser-liste li {
+    line-height: 1.5;
+    padding: 2px;
+}
+
+/* ------------------------------
+   OPSLAGSTAVLE
+   ------------------------------ */
+
+.messageboard-content {
+    margin-top: 40px;
+}
+
+.messageboard-title {
+    display: flex;
+    justify-content: center;
+    color: rgb(0, 56, 168);
+}
+
+.messageboard-text {
+    display: flex;
+    justify-content: center;
+    color: rgb(0, 56, 168);
+    font-size: 15px;
+    font-style: italic;
+    font-weight: lighter;
+}
+
+.messageboard-all {
+    margin-bottom: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.messageboard {
+    min-width: 1400px;
+    min-height: 900px;
+    background-image: url("../photos/opslagstavle.png");
+    background-size: cover; /* fylder hele containeren */
+    background-position: center; /* centrerer billedet */
+    background-repeat: no-repeat;
+
+    position: relative;
+}
+
+
+/* ---- POST-ITS ---- */
+.postit {
+    position: absolute;
+    padding: 30px 20px 20px 20px;
+    width: auto;
+    height: auto;
+    min-width: 140px;
+    min-height: 140px;
+    font-size: 12px;
+    font-weight: lighter;
+    font-style: italic;
+    line-height: 2;
+    background-color: #fff98c;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(0, 0, 0, 0.25);
+    transform-origin: top center;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Hover-effekt */
+.postit:hover {
+    transform: scale(1.07) rotate(0deg);
+    box-shadow: 0 12px 18px rgba(0, 0, 0, 0.4);
+    z-index: 10;
+}
+
+
+/* Farveskift mellem post-its */
+.postit:nth-child(odd) {
+    background-color: #fff98c;
+}
+
+
+/* Farveskift mellem post-its */
+.postit:nth-child(even) {
+    background-color: #ffc9e0;
+}
+
+
+/* ---- TEGNESTIFTER ---- */
+.pin {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    position: absolute;
+    top: -10px;
+    left: calc(50% - 8px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+    border: 2px solid rgba(255, 255, 255, 0.7);
+}
+
+/*------de røde tegnestifter------*/
+.red {
+    background-color: #e80404;
+}
+
+
+/* ---- PLACERING AF DE 12 POST-ITS ---- */
+
+
+/*------post-it 1- SHE SHARP------*/
+.p1 {
+    top: 13%;
+    left: 10%;
+    transform: rotate(-4deg);
+    width: 190px;
+}
+
+/*------post-it 2- redi school denmark------*/
+.p2 {
+    top: 15%;
+    left: 30%;
+    transform: rotate(3deg);
+    width: 250px;
+}
+
+/*------post-it 3- it camp for unde kvinder------*/
+.p3 {
+    top: 17%;
+    left: 55%;
+    transform: rotate(-7deg);
+    width: 250px;
+}
+
+/*------post-it 4- coding cafe for unge kvinder------*/
+.p4 {
+    top: 16%;
+    left: 78%;
+    transform: rotate(5deg);
+    width: 250px;
+}
+
+/*------post-it 5- techwomen cph------*/
+.p5 {
+    top: 38%;
+    left: 8%;
+    transform: rotate(-2deg);
+    width: 300px;
+}
+
+/*------post-it 6- women tech makers------*/
+.p6 {
+    top: 41%;
+    left: 32%;
+    transform: rotate(4deg);
+    width: 250px;
+}
+
+/*------post-it 7- wonder coders------*/
+.p7 {
+    top: 43%;
+    left: 57%;
+    transform: rotate(0deg);
+    width: 290px;
+}
+
+/*------post-it 8- code first girls------*/
+.p8 {
+    top: 40%;
+    left: 78%;
+    transform: rotate(3deg);
+    width: 250px;
+}
+
+/*------post-it 9- girls who code------*/
+.p9 {
+    top: 70%;
+    left: 12%;
+    transform: rotate(-3deg);
+    width: 250px;
+}
+
+/*------post-it 10- kvinde kend din kode------*/
+.p10 {
+    top: 67%;
+    left: 36%;
+    transform: rotate(6deg);
+    width: 220px;
+}
+
+/*------post-it 11-coding pirates------*/
+.p11 {
+    top: 73%;
+    left: 55%;
+    transform: rotate(-4deg);
+    width: 250px;
+}
+
+/*------post-it 12-women learn to code------*/
+.p12 {
+    top: 69%;
+    left: 75%;
+    transform: rotate(2deg);
+    width: 250px;
+}
+
+
+/* ------------------------------
+   FOOTER
+   ------------------------------ */
+
+/*-------------*/
+.footer {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #222;
+}
+
+/* ---------------- NEWSLETTER ---------------- */
+
+
+/*-------------*/
+.newsletter-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    background-color: #fcebf9;
+}
+
+/*-------------*/
+.newsletter-text {
+    max-width: 600px;
+    margin: 80px;
+}
+
+/*-------------*/
+.newsletter-text h2 {
+    color: rgb(0, 56, 168);
+    margin-bottom: 20px;
+}
+
+/*-------------*/
+.newsletter-text strong {
+    display: block;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+/*-------------*/
+.newsletter-text a {
+    color: rgb(0, 56, 168);
+}
+
+/*-------------*/
+.newsletter-form {
+    background: #fafafa;
+    margin: 80px;
+    padding: 20px 25px;
+    border-radius: 10px;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border: 1px solid #ececec;
+}
+
+/*-------------*/
+.newsletter-form input {
+    padding: 15px;
+    border-radius: 30px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
+
+/*-------------*/
+.newsletter-form button {
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background: #ffc9e0;
+    color: rgb(0, 56, 168);
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* ---------------- COLUMNS ---------------- */
+
+/*-------------*/
+.footer-columns {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 50px;
+    background-color: rgb(0, 56, 168);
+    color: #fcebf9;
+}
+
+/*-------------*/
+.footer-col h3 {
+    margin: 40px;
+    color: #fcebf9;
+}
+
+/*-------------*/
+.footer-col a {
+    color: white;
+    margin-left: 40px;
+    margin-bottom: 20px;
+    text-decoration: none;
+    display: block;
+}
+
+/*-------------*/
+.footer-col a:hover {
+    text-decoration: underline;
+}
+
+/*-------------*/
+.footer-col p {
+    margin-left: 40px;
+    margin-bottom: 20px;
+}
+
+/* Logo section */
+.footer-logo {
+    width: 150px;
+    margin-left: 40px;
+    margin-bottom: 20px;
+}
+
+/* Divider line */
+hr {
+    border: none;
+    border-top: 1px solid #e5e5e5;
+}
+
+
+/*-------------*/
+/*-------------*/
+/*-------------*/
